@@ -1,0 +1,6 @@
+{
+  "name": "CookPilot AI",
+  "description": "A personalized daily cooking and meal planning app featuring realistic Indian meal plans, grocery shopping lists, and budget estimations.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,28 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700&family=Fira+Code:wght@400;500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-mono: "Fira Code", monospace;
+
+  /* Natural Tones Palette classes mapped to tailwind color variables */
+  --color-natural-bg: #F8F5F2;
+  --color-natural-panel: #FFFFFF;
+  --color-natural-line: #E5E0D8;
+  --color-natural-sage: #7C8363;
+  --color-natural-clay: #D4A373;
+  --color-natural-moss: #4A4F3A;
+  --color-natural-ink: #2D2D2D;
+}
+
+body {
+  font-family: var(--font-sans);
+  background-color: var(--color-natural-bg);
+  color: var(--color-natural-ink);
+}
+
+h1, h2, h3, h4 {
+  font-family: var(--font-display);
+  color: var(--color-natural-moss);
+}
